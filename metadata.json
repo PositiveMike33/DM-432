@@ -1,0 +1,6 @@
+{
+  "name": "Daniel Marroquin",
+  "description": "Colección Instrumental 432 Hz — Daniel Marroquin. Lecteur PWA musical aux couleurs de la Colombie avec favoris, minuteur de sommeil et espace admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
